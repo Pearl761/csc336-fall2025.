@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Kyoto",
+    "country": "Japan",
+    "type": "City",
+    "imageUrl": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80",
+    "reason": "To experience the traditional tea ceremonies and cherry blossoms.",
+    "season": "Spring"
+  },
+  {
+    "id": 2,
+    "name": "Santorini",
+    "country": "Greece",
+    "type": "Beach",
+    "imageUrl": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=800&q=80",
+    "reason": "The blue domes and sunset views are legendary.",
+    "season": "Summer"
+  },
+  {
+    "id": 4,
+    "name": "Beijin",
+    "country": "China",
+    "type": "City",
+    "imageUrl": "https://pohcdn.com/sites/default/files/styles/paragraph__live_banner__lb_image__1880bp/public/live_banner/Beijing.jpg",
+    "reason": "The capital of China is an ancient city.",
+    "season": "all season"
+  }
+]
