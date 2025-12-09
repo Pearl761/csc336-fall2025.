@@ -3,8 +3,6 @@ import { Destination } from '../types';
 // Use real API (Express + JSON), not LocalStorage
 const USE_LOCAL_STORAGE = false;
 
-// 如果在本地开发（地址是 localhost），就用 localhost:3000
-// 如果是部署在 Render（不是 localhost），就用相对路径 /api/destinations
 const API_URL =
   window.location.hostname === 'localhost'
     ? 'http://localhost:3000/api/destinations'

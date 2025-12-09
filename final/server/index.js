@@ -16,7 +16,7 @@ const DATA_FILE = path.join(__dirname, 'data', 'destinations.json');
 app.use(cors());
 app.use(express.json());
 
-// 读 JSON
+// read JSON
 async function readDestinations() {
   try {
     const data = await fs.readFile(DATA_FILE, 'utf-8');
@@ -31,7 +31,7 @@ async function readDestinations() {
   }
 }
 
-// 写 JSON
+// write JSON
 async function writeDestinations(list) {
   await fs.writeFile(DATA_FILE, JSON.stringify(list, null, 2), 'utf-8');
 }
@@ -111,11 +111,11 @@ app.delete('/api/destinations/:id', async (req, res) => {
   }
 });
 
-// 静态文件（之后托管 React build）
+// Static file (later hosted React build)
 const publicDir = path.join(__dirname, 'public');
 app.use(express.static(publicDir));
 
-// 除 /api 外其他路径交给 React
+// Leave all paths except /api to React
 app.get('*', (req, res) => {
   if (req.path.startsWith('/api')) return res.status(404).end();
   res.sendFile(path.join(publicDir, 'index.html'));
